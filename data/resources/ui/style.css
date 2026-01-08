@@ -1,15 +1,24 @@
-.boxed-list > * list {
-    background: transparent;
-    border: 0px;
-    border-radius: 0px;
+.boxed-list>* list {
+  background: transparent;
+  border: 0px;
+  border-radius: 0px;
 }
 
 .boxed-list {
-    box-shadow: none;
+  box-shadow: none;
 }
 
 .vumeter {
-    border: 1px solid var(--border-color);
-    border-radius: 5px;
-    background-color: var(--card-bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  background-color: var(--card-bg-color);
 }
+
+list {
+  background-color: transparent;
+}
+
+button.toggle:not(:checked) {
+  background-color: transparent;
+}
+
